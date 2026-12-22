@@ -14,7 +14,14 @@ aiohttp = "==3.14.4"
 async-timeout = {version = "==5.0.1", markers = "python_version < '3.11'"}  # Required by aiohttp
 typing-extensions = ">=4.12.2"  # Required by aiohttp
 colorama = "==0.4.6"
-"discord.py" = {version = "==2.6.3", extras = ["speed"]}
+"discord.py" = "==2.6.3"
+
+# discord.py [speed] extra deps, with vulnerable orjson replaced
+aiodns = {version = "==4.0.4", markers = "sys_platform != 'win32'"}
+brotli = "==1.2.1"
+zstandard = "==0.25.0"
+meteorjson = {version = ">=3.13,<4", extras = ["orjson"]}
+
 emoji = "==2.8.0"
 isodate = "==0.6.1"
 motor = "==3.7.1"
